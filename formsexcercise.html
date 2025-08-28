@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <fieldset><legend> Customer Experience Survey</legend><label for="fruits">Store Number:</label>
+  <select name="Store Number" id="fruits">
+    <option value="Store">3109</option>
+    <option value="Store">2421</option>
+    <option value="Store" selected>5357</option>
+  </select>
+  <br><br><fieldset><legend>When You Visited</legend>
+  <label for="eventDate">Select Date:</label>
+<input type="date" id="eventDate" name="eventDate"> 
+
+
+<br>
+<label for="eventTime">Select Time:</label>
+<input type="time" id="eventTime" name="eventTime">
+ </fieldset>
+  <label for="userName">Name:</label>
+  <input type="text" id="userName" name="userName" required>
+  <br><br>
+
+  <label for="userEmail">Email:</label>
+  <input type="email" id="userEmail" name="userEmail" required>
+  <br><br>
+
+  <form>
+  <fieldset><legend>How Would You Rate Your Experience?</legend>
+  <input type="radio" id="satisfied" name="satisfaction" value="satisfied">
+  <label for="satisfied">Satisfied</label><br>
+
+  <input type="radio" id="neither dissatisfied or satisfied" name="satisfaction" value="neutral">
+  <label for="neutral">Neither Dissatified Or Satisfied</label><br>
+
+  <input type="radio" id="dissatisfied" name="satisfaction" value="dissatisfied">
+  <label for="dissatisfied">Dissatisfied</label><br> </fieldset>
+  <label for="experience">Tell us about your experience:</label><br>
+  <textarea id="experience" name="experience" rows="5" cols="50" placeholder="Share your thoughts here..."></textarea><br>
+  <html lang="en"> 
+<head>
+
+
+    <meta charset="UTF-8">
+    <title>Visit Counter</title>
+    <link rel="stylesheet" href="style.css">
+  <label for="experience">Times Visited In The Last Month:</label><br>
+  <textarea id="experience" name="experience" rows="5" cols="50" placeholder="Share your thoughts here..."></textarea><br>
+  <html lang="en"> 
+  <input type="checkbox"> Please check this box if you would be willing to be contacted about your experience.
+</head>
+<body>
+
+
+  <form action="/submit_form.php" method="post"></form>
+  <input type="submit" value="Submit Experience">
+</fieldset>
+</form>
+</form>
+</form>
+</form>
+</head>   
+</html>
